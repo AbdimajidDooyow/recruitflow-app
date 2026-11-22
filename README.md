@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# RecruitFlow
 
-# Run and deploy your AI Studio app
+An AI-powered job description generator built to help recruiters and hiring managers create clear, structured, and professional job postings in seconds.
 
-This contains everything you need to run RecruitFlow locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/e13b8d41-05cd-4571-b34d-15e253a95d15
+Writing detailed job descriptions from scratch takes time. RecruitFlow simplifies the hiring workflow: a recruiter enters a few basic details about a role (such as the job title, key skills, or experience level), and the AI generates a complete, ready-to-publish job description.
+
+## Key Features
+
+* **AI Job Description Generation:** Turns brief role inputs into structured job postings including role overview, responsibilities, and qualifications.
+* **Recruiter-Focused Workflow:** Designed to speed up repetitive hiring tasks and maintain consistent formatting across job listings.
+* **Fast & Lightweight:** Built with a clean interface for quick input and easy copying/exporting of generated descriptions.
+
+## Tech Stack
+
+* **Frontend:** React / TypeScript 
+* **AI Integration:** Google Gemini API
+* **Environment:** Node.js
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+### Prerequisites
+* Node.js installed on your machine
+* A Google Gemini API key
 
+### Setup Instructions
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key. This is read only by the local server, not by the browser.
-3. Run the app:
-   `npm run dev`
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+   cd YOUR_REPO_NAME
